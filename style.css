@@ -1,0 +1,18 @@
+*{
+    color: blue;
+    font-size: 35;
+    font-family: cursive;
+    background-color:brown;
+    margin:20px;
+    font-size: large;
+    font-family:cursive;
+}
+h1{
+    padding: 23;
+    border: 20px solid rgb(4,0,255);
+    font-size:288px;
+}
+p{
+    padding: 288px;
+    border:200px double black;
+}
